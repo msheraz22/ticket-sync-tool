@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+tickets.db
+*.db-journal
+ticket_sync.log
+.env
